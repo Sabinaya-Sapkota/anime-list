@@ -1,5 +1,5 @@
 {
-  "updated_at": 1795951896,
+  "updated_at": 1795982231,
   "entries": [
     {
       "id": 63537,
@@ -1232,6 +1232,16 @@
       "episodes_total": 12
     },
     {
+      "id": 1347,
+      "title": "Bubblegum Crisis",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/5/27361.jpg?s=2324bbb84b3d4b4e28224543843a4268",
+      "url": "https://myanimelist.net/anime/1347/Bubblegum_Crisis",
+      "status": "watching",
+      "score": 0,
+      "episodes_watched": 0,
+      "episodes_total": 8
+    },
+    {
       "id": 51371,
       "title": "Bucchigire!",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1729/141091.jpg?s=9bc7f26f0addefb2377af31acb316da8",
@@ -2442,6 +2452,16 @@
       "episodes_total": 12
     },
     {
+      "id": 5945,
+      "title": "Element Hunters",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1059/133878.jpg?s=505b63cc5e520b49ef9949dfff68dcd6",
+      "url": "https://myanimelist.net/anime/5945/Element_Hunters",
+      "status": "watching",
+      "score": 0,
+      "episodes_watched": 0,
+      "episodes_total": 39
+    },
+    {
       "id": 51417,
       "title": "Engage Kiss",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1549/125495.jpg?s=ccae8f6237a98e51a26f0654b42e0c72",
@@ -2470,6 +2490,16 @@
       "score": 0,
       "episodes_watched": 0,
       "episodes_total": 24
+    },
+    {
+      "id": 38853,
+      "title": "Ex-Arm",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1847/113935.jpg?s=6fbe303bd006061f7909bfe7a6d212de",
+      "url": "https://myanimelist.net/anime/38853/Ex-Arm",
+      "status": "watching",
+      "score": 0,
+      "episodes_watched": 0,
+      "episodes_total": 12
     },
     {
       "id": 45665,
@@ -3560,6 +3590,16 @@
       "score": 0,
       "episodes_watched": 0,
       "episodes_total": 13
+    },
+    {
+      "id": 413,
+      "title": "Hametsu no Mars",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1651/148871.jpg?s=adc2117e4901ff655b0e3503fb28391b",
+      "url": "https://myanimelist.net/anime/413/Hametsu_no_Mars",
+      "status": "watching",
+      "score": 0,
+      "episodes_watched": 0,
+      "episodes_total": 1
     },
     {
       "id": 6574,
@@ -9132,6 +9172,16 @@
       "episodes_total": 12
     },
     {
+      "id": 339,
+      "title": "Serial Experiments Lain",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1718/91550.jpg?s=acb0ab119d86def55918a4254406b4c4",
+      "url": "https://myanimelist.net/anime/339/Serial_Experiments_Lain",
+      "status": "watching",
+      "score": 0,
+      "episodes_watched": 0,
+      "episodes_total": 13
+    },
+    {
       "id": 31229,
       "title": "Servamp",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/8/80953.jpg?s=c9364a16771478f570f4f8f6f703f1f2",
@@ -9750,6 +9800,16 @@
       "score": 0,
       "episodes_watched": 0,
       "episodes_total": 13
+    },
+    {
+      "id": 1285,
+      "title": "Soukihei MD Geist",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/4/21433.jpg?s=c4bc4abb85760a8199003897dc06a04c",
+      "url": "https://myanimelist.net/anime/1285/Soukihei_MD_Geist",
+      "status": "watching",
+      "score": 0,
+      "episodes_watched": 0,
+      "episodes_total": 1
     },
     {
       "id": 8098,
