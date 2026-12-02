@@ -1,5 +1,5 @@
 {
-  "updated_at": 1796150411,
+  "updated_at": 1796225243,
   "entries": [
     {
       "id": 63537,
@@ -3412,6 +3412,16 @@
       "episodes_total": 10
     },
     {
+      "id": 59217,
+      "title": "Grotesqqque",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1865/158895.jpg?s=97a820cff54770903e40d26d62b9823e",
+      "url": "https://myanimelist.net/anime/59217/Grotesqqque",
+      "status": "watching",
+      "score": 0,
+      "episodes_watched": 0,
+      "episodes_total": 3
+    },
+    {
       "id": 62051,
       "title": "Grow Up Show: Himawari no Circus-dan",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1329/158716.jpg?s=cd62f4f5ee1a70569576bd5cb311fbf1",
@@ -6118,7 +6128,7 @@
       "url": "https://myanimelist.net/anime/18153/Kyoukai_no_Kanata",
       "status": "watching",
       "score": 0,
-      "episodes_watched": 0,
+      "episodes_watched": 9,
       "episodes_total": 12
     },
     {
@@ -6580,6 +6590,16 @@
       "score": 0,
       "episodes_watched": 0,
       "episodes_total": 24
+    },
+    {
+      "id": 62978,
+      "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1743/161250.jpg?s=d145d76936a434b08af8ba8e30153c45",
+      "url": "https://myanimelist.net/anime/62978/Majutsu_wo_Kiwamete_Tabi_ni_Deta_Tensei_Elf_Moteamashita_Jumyou_de_Ikeru_Densetsu_to_Naru",
+      "status": "watching",
+      "score": 0,
+      "episodes_watched": 0,
+      "episodes_total": 0
     },
     {
       "id": 1017,
@@ -10798,7 +10818,7 @@
       "url": "https://myanimelist.net/anime/63431/Tsuihou_sareta_Cheat_Fuyo_Majutsushi_wa_Kimama_na_Second_Life_wo_Ouka_suru_Ore_wa_Buki_dake_ja_Naku_Arayuru_Mono_ni_Kyouka_Point_wo_Fuyo_Dekiru_shi_Ore_no_Ishi_de_Itsudemo_Kouka_wo_Kaijo_Dekiru_kedo_Nokotta_Hitotachi_Daijoubu",
       "status": "watching",
       "score": 0,
-      "episodes_watched": 8,
+      "episodes_watched": 9,
       "episodes_total": 12
     },
     {
