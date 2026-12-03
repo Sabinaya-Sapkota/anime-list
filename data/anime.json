@@ -1,5 +1,5 @@
 {
-  "updated_at": 1796225243,
+  "updated_at": 1796320270,
   "entries": [
     {
       "id": 63537,
@@ -6122,16 +6122,6 @@
       "episodes_total": 12
     },
     {
-      "id": 18153,
-      "title": "Kyoukai no Kanata",
-      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/3/85468.jpg?s=edff74399086c4b64345a168f5437333",
-      "url": "https://myanimelist.net/anime/18153/Kyoukai_no_Kanata",
-      "status": "watching",
-      "score": 0,
-      "episodes_watched": 9,
-      "episodes_total": 12
-    },
-    {
       "id": 25015,
       "title": "Kyoukai no Kanata Movie 1: I'll Be Here - Kako-hen",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/6/73298.jpg?s=1f0f767ab1bd02d5a0670f304a0ee053",
@@ -6590,16 +6580,6 @@
       "score": 0,
       "episodes_watched": 0,
       "episodes_total": 24
-    },
-    {
-      "id": 62978,
-      "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
-      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1743/161250.jpg?s=d145d76936a434b08af8ba8e30153c45",
-      "url": "https://myanimelist.net/anime/62978/Majutsu_wo_Kiwamete_Tabi_ni_Deta_Tensei_Elf_Moteamashita_Jumyou_de_Ikeru_Densetsu_to_Naru",
-      "status": "watching",
-      "score": 0,
-      "episodes_watched": 0,
-      "episodes_total": 0
     },
     {
       "id": 1017,
@@ -9059,6 +9039,16 @@
       "status": "watching",
       "score": 0,
       "episodes_watched": 7,
+      "episodes_total": 12
+    },
+    {
+      "id": 64084,
+      "title": "Sekai Saikyou no Majo, Hajimemashita",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1341/159753.jpg?s=bd6dc5648bae152b1f64bec57dfee024",
+      "url": "https://myanimelist.net/anime/64084/Sekai_Saikyou_no_Majo_Hajimemashita",
+      "status": "watching",
+      "score": 0,
+      "episodes_watched": 9,
       "episodes_total": 12
     },
     {
@@ -13582,6 +13572,16 @@
       "episodes_total": 12
     },
     {
+      "id": 18153,
+      "title": "Kyoukai no Kanata",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/3/85468.jpg?s=edff74399086c4b64345a168f5437333",
+      "url": "https://myanimelist.net/anime/18153/Kyoukai_no_Kanata",
+      "status": "completed",
+      "score": 0,
+      "episodes_watched": 12,
+      "episodes_total": 12
+    },
+    {
       "id": 51764,
       "title": "Level 1 dakedo Unique Skill de Saikyou desu",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1579/136295.jpg?s=26a59873f92c6dd115ac183d0e475acc",
@@ -15460,6 +15460,16 @@
       "score": 0,
       "episodes_watched": 0,
       "episodes_total": 1
+    },
+    {
+      "id": 62978,
+      "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1743/161250.jpg?s=d145d76936a434b08af8ba8e30153c45",
+      "url": "https://myanimelist.net/anime/62978/Majutsu_wo_Kiwamete_Tabi_ni_Deta_Tensei_Elf_Moteamashita_Jumyou_de_Ikeru_Densetsu_to_Naru",
+      "status": "plan_to_watch",
+      "score": 0,
+      "episodes_watched": 0,
+      "episodes_total": 0
     },
     {
       "id": 63129,
