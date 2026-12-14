@@ -1,5 +1,5 @@
 {
-  "updated_at": 1797195363,
+  "updated_at": 1797240163,
   "entries": [
     {
       "id": 63537,
@@ -6978,7 +6978,7 @@
       "url": "https://myanimelist.net/anime/60948/Mezametara_Saikyou_Soubi_to_Uchuusenmochi_Datta_node_Ikkodate_Mezashite_Youhei_toshite_Jiyuu_ni_Ikitai",
       "status": "watching",
       "score": 0,
-      "episodes_watched": 9,
+      "episodes_watched": 11,
       "episodes_total": 13
     },
     {
@@ -9478,7 +9478,7 @@
       "url": "https://myanimelist.net/anime/63292/Shinja_Zero_no_Megami-sama_to_Hajimeru_Isekai_Kouryaku",
       "status": "watching",
       "score": 0,
-      "episodes_watched": 9,
+      "episodes_watched": 10,
       "episodes_total": 12
     },
     {
@@ -10330,16 +10330,6 @@
       "score": 0,
       "episodes_watched": 0,
       "episodes_total": 6
-    },
-    {
-      "id": 64340,
-      "title": "Tempal: Item no Chikara",
-      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1386/160022.jpg?s=dc837f98c3974bccf187da44bd3d4e60",
-      "url": "https://myanimelist.net/anime/64340/Tempal__Item_no_Chikara",
-      "status": "watching",
-      "score": 0,
-      "episodes_watched": 11,
-      "episodes_total": 12
     },
     {
       "id": 54275,
@@ -14810,6 +14800,16 @@
       "score": 0,
       "episodes_watched": 1,
       "episodes_total": 1
+    },
+    {
+      "id": 64340,
+      "title": "Tempal: Item no Chikara",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1386/160022.jpg?s=dc837f98c3974bccf187da44bd3d4e60",
+      "url": "https://myanimelist.net/anime/64340/Tempal__Item_no_Chikara",
+      "status": "completed",
+      "score": 0,
+      "episodes_watched": 12,
+      "episodes_total": 12
     },
     {
       "id": 47159,
