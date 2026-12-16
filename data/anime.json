@@ -1,5 +1,5 @@
 {
-  "updated_at": 1797391730,
+  "updated_at": 1797433513,
   "entries": [
     {
       "id": 63537,
@@ -10302,16 +10302,6 @@
       "episodes_total": 12
     },
     {
-      "id": 40594,
-      "title": "Tatoeba Last Dungeon Mae no Mura no Shounen ga Joban no Machi de Kurasu Youna Monogatari",
-      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1512/111549.jpg?s=acd41fe3f58f47387daec587db0eb324",
-      "url": "https://myanimelist.net/anime/40594/Tatoeba_Last_Dungeon_Mae_no_Mura_no_Shounen_ga_Joban_no_Machi_de_Kurasu_Youna_Monogatari",
-      "status": "watching",
-      "score": 0,
-      "episodes_watched": 2,
-      "episodes_total": 12
-    },
-    {
       "id": 62476,
       "title": "Tefuda ga Oome no Victoria",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1098/158743.jpg?s=3d162f119265d75a2a8d3c29554f20c5",
@@ -10798,7 +10788,7 @@
       "url": "https://myanimelist.net/anime/63431/Tsuihou_sareta_Cheat_Fuyo_Majutsushi_wa_Kimama_na_Second_Life_wo_Ouka_suru_Ore_wa_Buki_dake_ja_Naku_Arayuru_Mono_ni_Kyouka_Point_wo_Fuyo_Dekiru_shi_Ore_no_Ishi_de_Itsudemo_Kouka_wo_Kaijo_Dekiru_kedo_Nokotta_Hitotachi_Daijoubu",
       "status": "watching",
       "score": 0,
-      "episodes_watched": 9,
+      "episodes_watched": 11,
       "episodes_total": 12
     },
     {
@@ -14800,6 +14790,16 @@
       "score": 0,
       "episodes_watched": 1,
       "episodes_total": 1
+    },
+    {
+      "id": 40594,
+      "title": "Tatoeba Last Dungeon Mae no Mura no Shounen ga Joban no Machi de Kurasu Youna Monogatari",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1512/111549.jpg?s=acd41fe3f58f47387daec587db0eb324",
+      "url": "https://myanimelist.net/anime/40594/Tatoeba_Last_Dungeon_Mae_no_Mura_no_Shounen_ga_Joban_no_Machi_de_Kurasu_Youna_Monogatari",
+      "status": "completed",
+      "score": 0,
+      "episodes_watched": 12,
+      "episodes_total": 12
     },
     {
       "id": 64340,
