@@ -1,5 +1,5 @@
 {
-  "updated_at": 1797319243,
+  "updated_at": 1797391730,
   "entries": [
     {
       "id": 63537,
@@ -2059,6 +2059,16 @@
       "status": "watching",
       "score": 0,
       "episodes_watched": 6,
+      "episodes_total": 0
+    },
+    {
+      "id": 65170,
+      "title": "DemVAMPS",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1056/160507.jpg?s=a08b77e9b6bd6dbb2aa2f301a215b6ee",
+      "url": "https://myanimelist.net/anime/65170/DemVAMPS",
+      "status": "watching",
+      "score": 0,
+      "episodes_watched": 1,
       "episodes_total": 0
     },
     {
@@ -10298,7 +10308,7 @@
       "url": "https://myanimelist.net/anime/40594/Tatoeba_Last_Dungeon_Mae_no_Mura_no_Shounen_ga_Joban_no_Machi_de_Kurasu_Youna_Monogatari",
       "status": "watching",
       "score": 0,
-      "episodes_watched": 0,
+      "episodes_watched": 2,
       "episodes_total": 12
     },
     {
@@ -10409,16 +10419,6 @@
       "status": "watching",
       "score": 0,
       "episodes_watched": 5,
-      "episodes_total": 12
-    },
-    {
-      "id": 60601,
-      "title": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
-      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1533/159859.jpg?s=d57fd3f2b4e1ddad83c5181a8ce6b078",
-      "url": "https://myanimelist.net/anime/60601/Tensei_Kizoku_Kantei_Skill_de_Nariagaru_3rd_Season",
-      "status": "watching",
-      "score": 0,
-      "episodes_watched": 9,
       "episodes_total": 12
     },
     {
@@ -14856,6 +14856,16 @@
       "title": "Tensei Kizoku, Kantei Skill de Nariagaru 2nd Season",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1280/143705.jpg?s=da06286066d24c42ff680e58ffbcbb93",
       "url": "https://myanimelist.net/anime/59131/Tensei_Kizoku_Kantei_Skill_de_Nariagaru_2nd_Season",
+      "status": "completed",
+      "score": 0,
+      "episodes_watched": 12,
+      "episodes_total": 12
+    },
+    {
+      "id": 60601,
+      "title": "Tensei Kizoku, Kantei Skill de Nariagaru 3rd Season",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1533/159859.jpg?s=d57fd3f2b4e1ddad83c5181a8ce6b078",
+      "url": "https://myanimelist.net/anime/60601/Tensei_Kizoku_Kantei_Skill_de_Nariagaru_3rd_Season",
       "status": "completed",
       "score": 0,
       "episodes_watched": 12,
