@@ -1,5 +1,5 @@
 {
-  "updated_at": 1797504371,
+  "updated_at": 1797527039,
   "entries": [
     {
       "id": 63537,
@@ -8530,6 +8530,16 @@
       "score": 0,
       "episodes_watched": 1,
       "episodes_total": 13
+    },
+    {
+      "id": 53213,
+      "title": "Revenger",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1884/131748.jpg?s=8c3c60a38d723d6f2b4c941deda58b00",
+      "url": "https://myanimelist.net/anime/53213/Revenger",
+      "status": "watching",
+      "score": 0,
+      "episodes_watched": 0,
+      "episodes_total": 12
     },
     {
       "id": 31716,
