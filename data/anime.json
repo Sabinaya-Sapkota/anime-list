@@ -1,5 +1,5 @@
 {
-  "updated_at": 1797476435,
+  "updated_at": 1797504371,
   "entries": [
     {
       "id": 63537,
@@ -3172,6 +3172,16 @@
       "episodes_total": 201
     },
     {
+      "id": 61227,
+      "title": "Girls & Panzer: Motto Love Love Sakusen desu!",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1832/153628.jpg?s=35783b2bcc5c3e2cfd884bb2cf8a6d22",
+      "url": "https://myanimelist.net/anime/61227/Girls___Panzer__Motto_Love_Love_Sakusen_desu",
+      "status": "watching",
+      "score": 0,
+      "episodes_watched": 0,
+      "episodes_total": 12
+    },
+    {
       "id": 37998,
       "title": "Girly Air Force",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1046/97025.jpg?s=74193439374830108fe7496dad2919a8",
@@ -6172,6 +6182,16 @@
       "episodes_total": 1
     },
     {
+      "id": 63382,
+      "title": "Kyouran Reijou Nia Liston: Byoujaku Reijou ni Tensei shita Kamigoroshi no Bujin no Karei Naru Musouroku",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1000/159223.jpg?s=ae887e600e846075b53423c965d728c7",
+      "url": "https://myanimelist.net/anime/63382/Kyouran_Reijou_Nia_Liston__Byoujaku_Reijou_ni_Tensei_shita_Kamigoroshi_no_Bujin_no_Karei_Naru_Musouroku",
+      "status": "watching",
+      "score": 0,
+      "episodes_watched": 0,
+      "episodes_total": 25
+    },
+    {
       "id": 54617,
       "title": "Kyuujitsu no Warumono-san",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1124/138750.jpg?s=8c6998cc703373e6d27c50160120f9d8",
@@ -6430,6 +6450,16 @@
       "score": 0,
       "episodes_watched": 0,
       "episodes_total": 20
+    },
+    {
+      "id": 59204,
+      "title": "Magic Knight Rayearth (2026)",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1478/160268.jpg?s=bdd9201883470f0f15cc8ca1772dfb8f",
+      "url": "https://myanimelist.net/anime/59204/Magic_Knight_Rayearth_2026",
+      "status": "watching",
+      "score": 0,
+      "episodes_watched": 0,
+      "episodes_total": 0
     },
     {
       "id": 33299,
@@ -9880,6 +9910,16 @@
       "score": 0,
       "episodes_watched": 0,
       "episodes_total": 28
+    },
+    {
+      "id": 59978,
+      "title": "Sousou no Frieren 2nd Season",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1921/154528.jpg?s=60e2aab87c2f2ed3146565ae5e9df703",
+      "url": "https://myanimelist.net/anime/59978/Sousou_no_Frieren_2nd_Season",
+      "status": "watching",
+      "score": 0,
+      "episodes_watched": 0,
+      "episodes_total": 10
     },
     {
       "id": 59027,
@@ -15452,6 +15492,26 @@
       "episodes_total": 0
     },
     {
+      "id": 62100,
+      "title": "Hirayasumi",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1371/160291.jpg?s=32b27b724b0ee31c4e920f87cdbd3065",
+      "url": "https://myanimelist.net/anime/62100/Hirayasumi",
+      "status": "plan_to_watch",
+      "score": 0,
+      "episodes_watched": 0,
+      "episodes_total": 0
+    },
+    {
+      "id": 64058,
+      "title": "Kagurabachi",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1653/157089.jpg?s=0f94238b84df6a1763a89c74a6954ae5",
+      "url": "https://myanimelist.net/anime/64058/Kagurabachi",
+      "status": "plan_to_watch",
+      "score": 0,
+      "episodes_watched": 0,
+      "episodes_total": 0
+    },
+    {
       "id": 63136,
       "title": "Kaijuu 8-gou Movie",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1477/160682.jpg?s=6abf9f8a67b93d8da21d9e49e27cb3fe",
@@ -15486,6 +15546,26 @@
       "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1743/161250.jpg?s=d145d76936a434b08af8ba8e30153c45",
       "url": "https://myanimelist.net/anime/62978/Majutsu_wo_Kiwamete_Tabi_ni_Deta_Tensei_Elf_Moteamashita_Jumyou_de_Ikeru_Densetsu_to_Naru",
+      "status": "plan_to_watch",
+      "score": 0,
+      "episodes_watched": 0,
+      "episodes_total": 0
+    },
+    {
+      "id": 64950,
+      "title": "Shishite Ikiru SSS-kyuu Hunter",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1079/161621.jpg?s=e972c16c6e44ad0e0c569f5256073456",
+      "url": "https://myanimelist.net/anime/64950/Shishite_Ikiru_SSS-kyuu_Hunter",
+      "status": "plan_to_watch",
+      "score": 0,
+      "episodes_watched": 0,
+      "episodes_total": 0
+    },
+    {
+      "id": 63816,
+      "title": "Sousou no Frieren: Ougonkyou-hen",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1619/156313.jpg?s=a4e71af9bddd38b43badb6560fcb6d26",
+      "url": "https://myanimelist.net/anime/63816/Sousou_no_Frieren__Ougonkyou-hen",
       "status": "plan_to_watch",
       "score": 0,
       "episodes_watched": 0,
