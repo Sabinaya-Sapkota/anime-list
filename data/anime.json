@@ -1,5 +1,5 @@
 {
-  "updated_at": 1797673970,
+  "updated_at": 1797693720,
   "entries": [
     {
       "id": 63537,
@@ -8642,16 +8642,6 @@
       "episodes_total": 12
     },
     {
-      "id": 59787,
-      "title": "Romelia Senki",
-      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1208/160008.jpg?s=5d8437db737c2e8b8308ebbd07acc788",
-      "url": "https://myanimelist.net/anime/59787/Romelia_Senki",
-      "status": "watching",
-      "score": 0,
-      "episodes_watched": 10,
-      "episodes_total": 12
-    },
-    {
       "id": 52461,
       "title": "Rougo ni Sonaete Isekai de 8-manmai no Kinka wo Tamemasu",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1890/131473.jpg?s=ed08b1c10dc02394d55be4a5fd081bc9",
@@ -9699,7 +9689,7 @@
       "status": "watching",
       "score": 0,
       "episodes_watched": 1,
-      "episodes_total": 0
+      "episodes_total": 12
     },
     {
       "id": 33502,
@@ -14339,6 +14329,16 @@
       "status": "completed",
       "score": 0,
       "episodes_watched": 0,
+      "episodes_total": 12
+    },
+    {
+      "id": 59787,
+      "title": "Romelia Senki",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1208/160008.jpg?s=5d8437db737c2e8b8308ebbd07acc788",
+      "url": "https://myanimelist.net/anime/59787/Romelia_Senki",
+      "status": "completed",
+      "score": 0,
+      "episodes_watched": 12,
       "episodes_total": 12
     },
     {
