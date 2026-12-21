@@ -1,5 +1,5 @@
 {
-  "updated_at": 1797825695,
+  "updated_at": 1797856558,
   "entries": [
     {
       "id": 63537,
@@ -1190,6 +1190,16 @@
       "score": 0,
       "episodes_watched": 0,
       "episodes_total": 12
+    },
+    {
+      "id": 38186,
+      "title": "Bokutachi wa Benkyou ga Dekinai",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1602/100510.jpg?s=9a80ea63866d417746a3c2a04ce9caa8",
+      "url": "https://myanimelist.net/anime/38186/Bokutachi_wa_Benkyou_ga_Dekinai",
+      "status": "watching",
+      "score": 0,
+      "episodes_watched": 0,
+      "episodes_total": 13
     },
     {
       "id": 53494,
@@ -5242,16 +5252,6 @@
       "episodes_total": 36
     },
     {
-      "id": 62922,
-      "title": "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu",
-      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1498/159735.jpg?s=a92fdae72d343e7e9cde9df58933345a",
-      "url": "https://myanimelist.net/anime/62922/Kashita_Maryoku_wa_Revo_Barai_de_Kyousei_Choushuu",
-      "status": "watching",
-      "score": 0,
-      "episodes_watched": 10,
-      "episodes_total": 12
-    },
-    {
       "id": 61897,
       "title": "Katainaka no Ossan, Kensei ni Naru II",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1100/157173.jpg?s=5a8bf8cdfb21d9a356181dfc6214ec27",
@@ -6479,16 +6479,6 @@
       "status": "watching",
       "score": 0,
       "episodes_watched": 0,
-      "episodes_total": 13
-    },
-    {
-      "id": 56733,
-      "title": "Magical★Explorer",
-      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1666/160106.jpg?s=0a1cd677a46aed0d55e19eb739a520a5",
-      "url": "https://myanimelist.net/anime/56733/Magical★Explorer",
-      "status": "watching",
-      "score": 0,
-      "episodes_watched": 10,
       "episodes_total": 13
     },
     {
@@ -10462,16 +10452,6 @@
       "episodes_total": 12
     },
     {
-      "id": 61153,
-      "title": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
-      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1800/161295.jpg?s=50391ded8756d562c83b16015a1fa999",
-      "url": "https://myanimelist.net/anime/61153/Tensei_shita_Daiseijo_wa_Seijo_de_Aru_Koto_wo_Hitakakusu",
-      "status": "watching",
-      "score": 0,
-      "episodes_watched": 10,
-      "episodes_total": 13
-    },
-    {
       "id": 49891,
       "title": "Tensei shitara Ken deshita",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1191/127909.jpg?s=a66e2e5077f67e9dfb9d7671ecacf05e",
@@ -13352,6 +13332,16 @@
       "episodes_total": 12
     },
     {
+      "id": 62922,
+      "title": "Kashita Maryoku wa \"Revo Barai\" de Kyousei Choushuu",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1498/159735.jpg?s=a92fdae72d343e7e9cde9df58933345a",
+      "url": "https://myanimelist.net/anime/62922/Kashita_Maryoku_wa_Revo_Barai_de_Kyousei_Choushuu",
+      "status": "completed",
+      "score": 0,
+      "episodes_watched": 12,
+      "episodes_total": 12
+    },
+    {
       "id": 59452,
       "title": "Katainaka no Ossan, Kensei ni Naru",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1069/148148.jpg?s=0690fe03e56d5956667b737ec13041bd",
@@ -13670,6 +13660,16 @@
       "score": 0,
       "episodes_watched": 12,
       "episodes_total": 12
+    },
+    {
+      "id": 56733,
+      "title": "Magical★Explorer",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1666/160106.jpg?s=0a1cd677a46aed0d55e19eb739a520a5",
+      "url": "https://myanimelist.net/anime/56733/Magical★Explorer",
+      "status": "completed",
+      "score": 0,
+      "episodes_watched": 13,
+      "episodes_total": 13
     },
     {
       "id": 40571,
@@ -14930,6 +14930,16 @@
       "score": 0,
       "episodes_watched": 12,
       "episodes_total": 12
+    },
+    {
+      "id": 61153,
+      "title": "Tensei shita Daiseijo wa, Seijo de Aru Koto wo Hitakakusu",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1800/161295.jpg?s=50391ded8756d562c83b16015a1fa999",
+      "url": "https://myanimelist.net/anime/61153/Tensei_shita_Daiseijo_wa_Seijo_de_Aru_Koto_wo_Hitakakusu",
+      "status": "completed",
+      "score": 0,
+      "episodes_watched": 13,
+      "episodes_total": 13
     },
     {
       "id": 53516,
