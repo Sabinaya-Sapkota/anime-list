@@ -1,5 +1,5 @@
 {
-  "updated_at": 1797933635,
+  "updated_at": 1797960559,
   "entries": [
     {
       "id": 63537,
@@ -3862,16 +3862,6 @@
       "episodes_total": 15
     },
     {
-      "id": 61686,
-      "title": "Heroine? Seijo? Iie, All Works Maid desu (Hokori)!",
-      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1498/158290.jpg?s=346aaae80466a341a9a6408740652b40",
-      "url": "https://myanimelist.net/anime/61686/Heroine_Seijo_Iie_All_Works_Maid_desu_Hokori",
-      "status": "watching",
-      "score": 0,
-      "episodes_watched": 11,
-      "episodes_total": 12
-    },
-    {
       "id": 60658,
       "title": "Hibi wa Sugiredo Meshi Umashi",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1221/148863.jpg?s=fb861e2b8d6ad9aef9b3c96b3f2673fe",
@@ -4198,7 +4188,7 @@
       "url": "https://myanimelist.net/anime/62590/Hotel_Inhumans_2nd_Season",
       "status": "watching",
       "score": 0,
-      "episodes_watched": 8,
+      "episodes_watched": 12,
       "episodes_total": 13
     },
     {
@@ -7582,16 +7572,6 @@
       "episodes_total": 12
     },
     {
-      "id": 62893,
-      "title": "Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana ga Ookisugita Ken",
-      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1045/157132.jpg?s=2acf4ee0c1d586b46da5cd6956f5ee33",
-      "url": "https://myanimelist.net/anime/62893/Nigashita_Sakana_wa_Ookikatta_ga_Tsuriageta_Sakana_ga_Ookisugita_Ken",
-      "status": "watching",
-      "score": 0,
-      "episodes_watched": 11,
-      "episodes_total": 12
-    },
-    {
       "id": 54724,
       "title": "Nige Jouzu no Wakagimi",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1386/140401.jpg?s=e970fbb45a6d82beb005e46c677c0607",
@@ -8039,16 +8019,6 @@
       "status": "watching",
       "score": 0,
       "episodes_watched": 0,
-      "episodes_total": 12
-    },
-    {
-      "id": 54000,
-      "title": "Otome Game Sekai wa Mob ni Kibishii Sekai desu 2",
-      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1285/158337.jpg?s=3ce2c44a6fbcdf190b59a751d764a1a3",
-      "url": "https://myanimelist.net/anime/54000/Otome_Game_Sekai_wa_Mob_ni_Kibishii_Sekai_desu_2",
-      "status": "watching",
-      "score": 0,
-      "episodes_watched": 11,
       "episodes_total": 12
     },
     {
@@ -11942,16 +11912,6 @@
       "episodes_total": 24
     },
     {
-      "id": 61983,
-      "title": "Yuusha Party ni Kawaii Ko ga Ita node, Kokuhaku shitemita.",
-      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1573/152828.jpg?s=cf919de0a2bd156bb12f15a87321becf",
-      "url": "https://myanimelist.net/anime/61983/Yuusha_Party_ni_Kawaii_Ko_ga_Ita_node_Kokuhaku_shitemita",
-      "status": "watching",
-      "score": 0,
-      "episodes_watched": 12,
-      "episodes_total": 13
-    },
-    {
       "id": 52046,
       "title": "Yuusha Party wo Tsuihou sareta Beast Tamer, Saikyoushu no Nekomimi Shoujo to Deau",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1084/126652.jpg?s=94f950955d928893c2d5ad4375b9d8e3",
@@ -12960,6 +12920,16 @@
       "score": 0,
       "episodes_watched": 1,
       "episodes_total": 1
+    },
+    {
+      "id": 61686,
+      "title": "Heroine? Seijo? Iie, All Works Maid desu (Hokori)!",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1498/158290.jpg?s=346aaae80466a341a9a6408740652b40",
+      "url": "https://myanimelist.net/anime/61686/Heroine_Seijo_Iie_All_Works_Maid_desu_Hokori",
+      "status": "completed",
+      "score": 0,
+      "episodes_watched": 12,
+      "episodes_total": 12
     },
     {
       "id": 60028,
@@ -14082,6 +14052,16 @@
       "episodes_total": 12
     },
     {
+      "id": 62893,
+      "title": "Nigashita Sakana wa Ookikatta ga Tsuriageta Sakana ga Ookisugita Ken",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1045/157132.jpg?s=2acf4ee0c1d586b46da5cd6956f5ee33",
+      "url": "https://myanimelist.net/anime/62893/Nigashita_Sakana_wa_Ookikatta_ga_Tsuriageta_Sakana_ga_Ookisugita_Ken",
+      "status": "completed",
+      "score": 0,
+      "episodes_watched": 12,
+      "episodes_total": 12
+    },
+    {
       "id": 49612,
       "title": "Ningen Fushin no Boukensha-tachi ga Sekai wo Sukuu you desu",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1446/131578.jpg?s=f67133009a25e5b0bc6f703094e0f404",
@@ -14226,6 +14206,16 @@
       "title": "Otome Game Sekai wa Mob ni Kibishii Sekai desu",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1161/121462.jpg?s=b51a69cd676a053bdf83f5e79d3ff7fa",
       "url": "https://myanimelist.net/anime/50461/Otome_Game_Sekai_wa_Mob_ni_Kibishii_Sekai_desu",
+      "status": "completed",
+      "score": 0,
+      "episodes_watched": 12,
+      "episodes_total": 12
+    },
+    {
+      "id": 54000,
+      "title": "Otome Game Sekai wa Mob ni Kibishii Sekai desu 2",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1285/158337.jpg?s=3ce2c44a6fbcdf190b59a751d764a1a3",
+      "url": "https://myanimelist.net/anime/54000/Otome_Game_Sekai_wa_Mob_ni_Kibishii_Sekai_desu_2",
       "status": "completed",
       "score": 0,
       "episodes_watched": 12,
@@ -15472,6 +15462,16 @@
       "episodes_total": 18
     },
     {
+      "id": 61983,
+      "title": "Yuusha Party ni Kawaii Ko ga Ita node, Kokuhaku shitemita.",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1573/152828.jpg?s=cf919de0a2bd156bb12f15a87321becf",
+      "url": "https://myanimelist.net/anime/61983/Yuusha_Party_ni_Kawaii_Ko_ga_Ita_node_Kokuhaku_shitemita",
+      "status": "completed",
+      "score": 0,
+      "episodes_watched": 13,
+      "episodes_total": 13
+    },
+    {
       "id": 61128,
       "title": "Yuusha Party wo Oidasareta Kiyoubinbou",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1486/153135.jpg?s=f9613e153ebcb24e660d5004c76a2752",
@@ -15550,6 +15550,16 @@
       "score": 0,
       "episodes_watched": 1,
       "episodes_total": 1
+    },
+    {
+      "id": 61925,
+      "title": "A-Rank Party wo Ridatsu shita Ore wa, Moto Oshiego-tachi to Meikyuu Shinbu wo Mezasu. 2nd Season",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1563/150779.jpg?s=766faef96284743e39eb427a17c80e89",
+      "url": "https://myanimelist.net/anime/61925/A-Rank_Party_wo_Ridatsu_shita_Ore_wa_Moto_Oshiego-tachi_to_Meikyuu_Shinbu_wo_Mezasu_2nd_Season",
+      "status": "plan_to_watch",
+      "score": 0,
+      "episodes_watched": 0,
+      "episodes_total": 0
     },
     {
       "id": 61967,
@@ -15746,6 +15756,16 @@
       "title": "Youchien Wars",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1824/161375.jpg?s=6bb777736ca83fe32ea88f01d9071fb0",
       "url": "https://myanimelist.net/anime/62613/Youchien_Wars",
+      "status": "plan_to_watch",
+      "score": 0,
+      "episodes_watched": 0,
+      "episodes_total": 0
+    },
+    {
+      "id": 65335,
+      "title": "Yuusha Party ni Kawaii Ko ga Ita node, Kokuhaku shitemita. 2nd Season",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1743/160918.jpg?s=0b826d50f8e99e1e9eb995ee056545e3",
+      "url": "https://myanimelist.net/anime/65335/Yuusha_Party_ni_Kawaii_Ko_ga_Ita_node_Kokuhaku_shitemita_2nd_Season",
       "status": "plan_to_watch",
       "score": 0,
       "episodes_watched": 0,
