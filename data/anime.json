@@ -1,5 +1,5 @@
 {
-  "updated_at": 1797995102,
+  "updated_at": 1798024230,
   "entries": [
     {
       "id": 63537,
@@ -9598,7 +9598,7 @@
       "url": "https://myanimelist.net/anime/63754/Shiotaiou_no_Satou-san_ga_Ore_ni_dake_Amai",
       "status": "watching",
       "score": 0,
-      "episodes_watched": 2,
+      "episodes_watched": 3,
       "episodes_total": 12
     },
     {
@@ -10859,16 +10859,6 @@
       "status": "watching",
       "score": 0,
       "episodes_watched": 0,
-      "episodes_total": 12
-    },
-    {
-      "id": 63431,
-      "title": "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
-      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1963/160339.jpg?s=4d56b64844241ea078015842aac25431",
-      "url": "https://myanimelist.net/anime/63431/Tsuihou_sareta_Cheat_Fuyo_Majutsushi_wa_Kimama_na_Second_Life_wo_Ouka_suru_Ore_wa_Buki_dake_ja_Naku_Arayuru_Mono_ni_Kyouka_Point_wo_Fuyo_Dekiru_shi_Ore_no_Ishi_de_Itsudemo_Kouka_wo_Kaijo_Dekiru_kedo_Nokotta_Hitotachi_Daijoubu",
-      "status": "watching",
-      "score": 0,
-      "episodes_watched": 11,
       "episodes_total": 12
     },
     {
@@ -15262,6 +15252,16 @@
       "episodes_total": 12
     },
     {
+      "id": 63431,
+      "title": "Tsuihou sareta Cheat Fuyo Majutsushi wa Kimama na Second Life wo Ouka suru. Ore wa Buki dake ja Naku, Arayuru Mono ni \"Kyouka Point\" wo Fuyo Dekiru shi, Ore no Ishi de Itsudemo Kouka wo Kaijo Dekiru kedo, Nokotta Hitotachi Daijoubu?",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1963/160339.jpg?s=4d56b64844241ea078015842aac25431",
+      "url": "https://myanimelist.net/anime/63431/Tsuihou_sareta_Cheat_Fuyo_Majutsushi_wa_Kimama_na_Second_Life_wo_Ouka_suru_Ore_wa_Buki_dake_ja_Naku_Arayuru_Mono_ni_Kyouka_Point_wo_Fuyo_Dekiru_shi_Ore_no_Ishi_de_Itsudemo_Kouka_wo_Kaijo_Dekiru_kedo_Nokotta_Hitotachi_Daijoubu",
+      "status": "completed",
+      "score": 0,
+      "episodes_watched": 12,
+      "episodes_total": 12
+    },
+    {
       "id": 43523,
       "title": "Tsuki ga Michibiku Isekai Douchuu",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1950/116474.jpg?s=de87fe2c1664dba7c4558e0446584048",
@@ -15724,7 +15724,7 @@
     {
       "id": 63129,
       "title": "Tensei shitara Slime Datta Ken 4th Season Part 2",
-      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1803/154473.jpg?s=aff5bec26b6a451f7a1b9829b42a8f98",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1905/162288.jpg?s=c3e5a9216b452315ef37734d6ce02e1c",
       "url": "https://myanimelist.net/anime/63129/Tensei_shitara_Slime_Datta_Ken_4th_Season_Part_2",
       "status": "plan_to_watch",
       "score": 0,
