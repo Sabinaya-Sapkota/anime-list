@@ -1,5 +1,5 @@
 {
-  "updated_at": 1798088198,
+  "updated_at": 1798114250,
   "entries": [
     {
       "id": 63537,
@@ -4592,16 +4592,6 @@
       "episodes_total": 6
     },
     {
-      "id": 63324,
-      "title": "Iwamoto-senpai no Suisen",
-      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1112/158450.jpg?s=eae2f345cf7b3aaac90030c0336902d3",
-      "url": "https://myanimelist.net/anime/63324/Iwamoto-senpai_no_Suisen",
-      "status": "watching",
-      "score": 0,
-      "episodes_watched": 11,
-      "episodes_total": 12
-    },
-    {
       "id": 14765,
       "title": "Ixion Saga DT",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/8/42863.jpg?s=1ecc8f7a7bfcd45ef9021f8e33b110c6",
@@ -4950,16 +4940,6 @@
       "score": 0,
       "episodes_watched": 2,
       "episodes_total": 4
-    },
-    {
-      "id": 52446,
-      "title": "Kaiko sareta Ankoku Heishi (30-dai) no Slow na Second Life",
-      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1224/132328.jpg?s=c50c8e5e1d1bac86811348a0b61c8a84",
-      "url": "https://myanimelist.net/anime/52446/Kaiko_sareta_Ankoku_Heishi_30-dai_no_Slow_na_Second_Life",
-      "status": "watching",
-      "score": 0,
-      "episodes_watched": 5,
-      "episodes_total": 12
     },
     {
       "id": 42544,
@@ -8032,16 +8012,6 @@
       "episodes_total": 12
     },
     {
-      "id": 38395,
-      "title": "Otona no Bouguya-san",
-      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1590/111713.jpg?s=589c3560f5a300102ccde2eec55a398e",
-      "url": "https://myanimelist.net/anime/38395/Otona_no_Bouguya-san",
-      "status": "watching",
-      "score": 0,
-      "episodes_watched": 2,
-      "episodes_total": 12
-    },
-    {
       "id": 51705,
       "title": "Otonari ni Ginga",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1091/135041.jpg?s=5e509732c69daa603c66236168dd25d3",
@@ -8770,16 +8740,6 @@
       "score": 0,
       "episodes_watched": 0,
       "episodes_total": 120
-    },
-    {
-      "id": 62825,
-      "title": "Saikyou no Shokugyou wa Yuusha demo Kenja demo Naku Kanteishi (Kari) Rashii desu yo?",
-      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1632/155095.jpg?s=a8187c41b0eb04d97b10fc4e5b06e348",
-      "url": "https://myanimelist.net/anime/62825/Saikyou_no_Shokugyou_wa_Yuusha_demo_Kenja_demo_Naku_Kanteishi_Kari_Rashii_desu_yo",
-      "status": "watching",
-      "score": 0,
-      "episodes_watched": 9,
-      "episodes_total": 12
     },
     {
       "id": 50932,
@@ -13152,6 +13112,16 @@
       "episodes_total": 1
     },
     {
+      "id": 63324,
+      "title": "Iwamoto-senpai no Suisen",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1112/158450.jpg?s=eae2f345cf7b3aaac90030c0336902d3",
+      "url": "https://myanimelist.net/anime/63324/Iwamoto-senpai_no_Suisen",
+      "status": "completed",
+      "score": 0,
+      "episodes_watched": 12,
+      "episodes_total": 12
+    },
+    {
       "id": 58822,
       "title": "Izure Saikyou no Renkinjutsushi?",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1431/146222.jpg?s=4542470f9d67de4293f6c506a2615a5d",
@@ -13290,6 +13260,16 @@
       "score": 0,
       "episodes_watched": 0,
       "episodes_total": 1
+    },
+    {
+      "id": 52446,
+      "title": "Kaiko sareta Ankoku Heishi (30-dai) no Slow na Second Life",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1224/132328.jpg?s=c50c8e5e1d1bac86811348a0b61c8a84",
+      "url": "https://myanimelist.net/anime/52446/Kaiko_sareta_Ankoku_Heishi_30-dai_no_Slow_na_Second_Life",
+      "status": "completed",
+      "score": 0,
+      "episodes_watched": 12,
+      "episodes_total": 12
     },
     {
       "id": 62050,
@@ -14212,6 +14192,16 @@
       "episodes_total": 12
     },
     {
+      "id": 38395,
+      "title": "Otona no Bouguya-san",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1590/111713.jpg?s=589c3560f5a300102ccde2eec55a398e",
+      "url": "https://myanimelist.net/anime/38395/Otona_no_Bouguya-san",
+      "status": "completed",
+      "score": 0,
+      "episodes_watched": 12,
+      "episodes_total": 12
+    },
+    {
       "id": 40834,
       "title": "Ousama Ranking",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1347/117616.jpg?s=2917e50f8e02436c61fe06212454bedc",
@@ -14519,6 +14509,16 @@
       "status": "completed",
       "score": 0,
       "episodes_watched": 0,
+      "episodes_total": 12
+    },
+    {
+      "id": 62825,
+      "title": "Saikyou no Shokugyou wa Yuusha demo Kenja demo Naku Kanteishi (Kari) Rashii desu yo?",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1632/155095.jpg?s=a8187c41b0eb04d97b10fc4e5b06e348",
+      "url": "https://myanimelist.net/anime/62825/Saikyou_no_Shokugyou_wa_Yuusha_demo_Kenja_demo_Naku_Kanteishi_Kari_Rashii_desu_yo",
+      "status": "completed",
+      "score": 0,
+      "episodes_watched": 12,
       "episodes_total": 12
     },
     {
@@ -15569,7 +15569,7 @@
       "status": "plan_to_watch",
       "score": 0,
       "episodes_watched": 0,
-      "episodes_total": 0
+      "episodes_total": 13
     },
     {
       "id": 62589,
