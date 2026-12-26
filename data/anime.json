@@ -1,5 +1,5 @@
 {
-  "updated_at": 1798260023,
+  "updated_at": 1798284394,
   "entries": [
     {
       "id": 63537,
@@ -3330,6 +3330,16 @@
       "score": 0,
       "episodes_watched": 0,
       "episodes_total": 24
+    },
+    {
+      "id": 4039,
+      "title": "Golgo 13 (TV)",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/9/25423.jpg?s=bc2522b51ff512aba2c6a1379cd980fd",
+      "url": "https://myanimelist.net/anime/4039/Golgo_13_TV",
+      "status": "watching",
+      "score": 0,
+      "episodes_watched": 0,
+      "episodes_total": 50
     },
     {
       "id": 49345,
@@ -10822,16 +10832,6 @@
       "episodes_total": 12
     },
     {
-      "id": 59741,
-      "title": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
-      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1322/158711.jpg?s=df0596fb79eebd0076f96dea98b26b50",
-      "url": "https://myanimelist.net/anime/59741/Tsuihou_sareta_Tensei_Juukishi_wa_Game_Chishiki_de_Musou_suru",
-      "status": "watching",
-      "score": 0,
-      "episodes_watched": 25,
-      "episodes_total": 26
-    },
-    {
       "id": 60523,
       "title": "Tsuihousha Shokudou e Youkoso!",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1313/149355.jpg?s=f096e65a31107f1c02c7e39424301acb",
@@ -15260,6 +15260,16 @@
       "score": 0,
       "episodes_watched": 12,
       "episodes_total": 12
+    },
+    {
+      "id": 59741,
+      "title": "Tsuihou sareta Tensei Juukishi wa Game Chishiki de Musou suru",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1322/158711.jpg?s=df0596fb79eebd0076f96dea98b26b50",
+      "url": "https://myanimelist.net/anime/59741/Tsuihou_sareta_Tensei_Juukishi_wa_Game_Chishiki_de_Musou_suru",
+      "status": "completed",
+      "score": 0,
+      "episodes_watched": 26,
+      "episodes_total": 26
     },
     {
       "id": 43523,
