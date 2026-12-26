@@ -1,5 +1,5 @@
 {
-  "updated_at": 1798284394,
+  "updated_at": 1798305630,
   "entries": [
     {
       "id": 63537,
@@ -4532,6 +4532,26 @@
       "episodes_total": 12
     },
     {
+      "id": 34012,
+      "title": "Isekai Shokudou",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/3/86666.jpg?s=538fdc80bc7151476867ce53cb83788d",
+      "url": "https://myanimelist.net/anime/34012/Isekai_Shokudou",
+      "status": "watching",
+      "score": 0,
+      "episodes_watched": 0,
+      "episodes_total": 12
+    },
+    {
+      "id": 48804,
+      "title": "Isekai Shokudou 2",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1777/117885.jpg?s=79865016b5694df130bd3ef939e3dce5",
+      "url": "https://myanimelist.net/anime/48804/Isekai_Shokudou_2",
+      "status": "watching",
+      "score": 0,
+      "episodes_watched": 0,
+      "episodes_total": 12
+    },
+    {
       "id": 55848,
       "title": "Isekai Suicide Squad",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1644/142052.jpg?s=5337e27cf9e883b6f134ce01e6182241",
@@ -6900,6 +6920,16 @@
       "score": 0,
       "episodes_watched": 0,
       "episodes_total": 12
+    },
+    {
+      "id": 10721,
+      "title": "Mawaru Penguindrum",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/5/30238.jpg?s=4697f05586c55c466fd5b139b5adffc8",
+      "url": "https://myanimelist.net/anime/10721/Mawaru_Penguindrum",
+      "status": "watching",
+      "score": 0,
+      "episodes_watched": 0,
+      "episodes_total": 24
     },
     {
       "id": 37964,
@@ -11749,6 +11779,16 @@
       "status": "watching",
       "score": 0,
       "episodes_watched": 1,
+      "episodes_total": 12
+    },
+    {
+      "id": 4548,
+      "title": "Yozakura Quartet",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/11/74266.jpg?s=b7e4d42acc9443da38934042f0a6dcab",
+      "url": "https://myanimelist.net/anime/4548/Yozakura_Quartet",
+      "status": "watching",
+      "score": 0,
+      "episodes_watched": 0,
       "episodes_total": 12
     },
     {
