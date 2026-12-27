@@ -1,5 +1,5 @@
 {
-  "updated_at": 1798359190,
+  "updated_at": 1798386719,
   "entries": [
     {
       "id": 63537,
@@ -7082,16 +7082,6 @@
       "episodes_total": 13
     },
     {
-      "id": 60948,
-      "title": "Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",
-      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1889/160053.jpg?s=ee843e133616f84b9ea79152fe263881",
-      "url": "https://myanimelist.net/anime/60948/Mezametara_Saikyou_Soubi_to_Uchuusenmochi_Datta_node_Ikkodate_Mezashite_Youhei_toshite_Jiyuu_ni_Ikitai",
-      "status": "watching",
-      "score": 0,
-      "episodes_watched": 12,
-      "episodes_total": 13
-    },
-    {
       "id": 42178,
       "title": "Mi Bao Zhi Guo",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1449/108024.jpg?s=fc4888f6af36a0e9476c316c9fbbac8a",
@@ -9549,16 +9539,6 @@
       "status": "watching",
       "score": 0,
       "episodes_watched": 1,
-      "episodes_total": 12
-    },
-    {
-      "id": 63292,
-      "title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
-      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1016/159863.jpg?s=b6edbd0b3ed3529bb8a237f15acd269f",
-      "url": "https://myanimelist.net/anime/63292/Shinja_Zero_no_Megami-sama_to_Hajimeru_Isekai_Kouryaku",
-      "status": "watching",
-      "score": 0,
-      "episodes_watched": 11,
       "episodes_total": 12
     },
     {
@@ -13882,6 +13862,16 @@
       "episodes_total": 12
     },
     {
+      "id": 60948,
+      "title": "Mezametara Saikyou Soubi to Uchuusenmochi Datta node, Ikkodate Mezashite Youhei toshite Jiyuu ni Ikitai",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1889/160053.jpg?s=ee843e133616f84b9ea79152fe263881",
+      "url": "https://myanimelist.net/anime/60948/Mezametara_Saikyou_Soubi_to_Uchuusenmochi_Datta_node_Ikkodate_Mezashite_Youhei_toshite_Jiyuu_ni_Ikitai",
+      "status": "completed",
+      "score": 0,
+      "episodes_watched": 13,
+      "episodes_total": 13
+    },
+    {
       "id": 61276,
       "title": "Mikata ga Yowasugite Hojo Mahou ni Tesshiteita Kyuutei Mahoushi, Tsuihou sarete Saikyou wo Mezasu",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1732/153360.jpg?s=f4ff6fc9f1ebd569360b8d80231f8144",
@@ -14690,6 +14680,16 @@
       "score": 0,
       "episodes_watched": 0,
       "episodes_total": 25
+    },
+    {
+      "id": 63292,
+      "title": "Shinja Zero no Megami-sama to Hajimeru Isekai Kouryaku",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1016/159863.jpg?s=b6edbd0b3ed3529bb8a237f15acd269f",
+      "url": "https://myanimelist.net/anime/63292/Shinja_Zero_no_Megami-sama_to_Hajimeru_Isekai_Kouryaku",
+      "status": "completed",
+      "score": 0,
+      "episodes_watched": 12,
+      "episodes_total": 12
     },
     {
       "id": 60303,
