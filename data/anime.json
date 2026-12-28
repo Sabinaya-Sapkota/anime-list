@@ -1,5 +1,5 @@
 {
-  "updated_at": 1798418115,
+  "updated_at": 1798443838,
   "entries": [
     {
       "id": 63537,
@@ -4190,16 +4190,6 @@
       "score": 0,
       "episodes_watched": 2,
       "episodes_total": 12
-    },
-    {
-      "id": 62590,
-      "title": "Hotel Inhumans 2nd Season",
-      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1903/159928.jpg?s=89bf6669428084256f17529239044662",
-      "url": "https://myanimelist.net/anime/62590/Hotel_Inhumans_2nd_Season",
-      "status": "watching",
-      "score": 0,
-      "episodes_watched": 12,
-      "episodes_total": 13
     },
     {
       "id": 56425,
@@ -12956,6 +12946,16 @@
       "title": "Hotel Inhumans",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1900/150443.jpg?s=10a009c28985b392421c98b2c1de5b5c",
       "url": "https://myanimelist.net/anime/60260/Hotel_Inhumans",
+      "status": "completed",
+      "score": 0,
+      "episodes_watched": 13,
+      "episodes_total": 13
+    },
+    {
+      "id": 62590,
+      "title": "Hotel Inhumans 2nd Season",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1903/159928.jpg?s=89bf6669428084256f17529239044662",
+      "url": "https://myanimelist.net/anime/62590/Hotel_Inhumans_2nd_Season",
       "status": "completed",
       "score": 0,
       "episodes_watched": 13,
