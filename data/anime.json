@@ -1,5 +1,5 @@
 {
-  "updated_at": 1798443838,
+  "updated_at": 1798482847,
   "entries": [
     {
       "id": 63537,
@@ -9092,16 +9092,6 @@
       "episodes_total": 12
     },
     {
-      "id": 62435,
-      "title": "Sekai Saikyou no Kouei: Meikyuukoku no Shinjin Tansakusha",
-      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1380/157378.jpg?s=0de33d456c567d716f56be530f736d83",
-      "url": "https://myanimelist.net/anime/62435/Sekai_Saikyou_no_Kouei__Meikyuukoku_no_Shinjin_Tansakusha",
-      "status": "watching",
-      "score": 0,
-      "episodes_watched": 7,
-      "episodes_total": 12
-    },
-    {
       "id": 64084,
       "title": "Sekai Saikyou no Majo, Hajimemashita",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1341/159753.jpg?s=bd6dc5648bae152b1f64bec57dfee024",
@@ -13348,7 +13338,7 @@
       "url": "https://myanimelist.net/anime/41312/Kami-tachi_ni_Hirowareta_Otoko",
       "status": "completed",
       "score": 0,
-      "episodes_watched": 0,
+      "episodes_watched": 12,
       "episodes_total": 12
     },
     {
@@ -13588,7 +13578,7 @@
       "url": "https://myanimelist.net/anime/30831/Kono_Subarashii_Sekai_ni_Shukufuku_wo",
       "status": "completed",
       "score": 0,
-      "episodes_watched": 0,
+      "episodes_watched": 10,
       "episodes_total": 10
     },
     {
@@ -14108,7 +14098,7 @@
       "url": "https://myanimelist.net/anime/51648/Nozomanu_Fushi_no_Boukensha",
       "status": "completed",
       "score": 0,
-      "episodes_watched": 0,
+      "episodes_watched": 12,
       "episodes_total": 12
     },
     {
@@ -14508,7 +14498,7 @@
       "url": "https://myanimelist.net/anime/53590/Saijaku_Tamer_wa_Gomi_Hiroi_no_Tabi_wo_Hajimemashita",
       "status": "completed",
       "score": 0,
-      "episodes_watched": 0,
+      "episodes_watched": 12,
       "episodes_total": 12
     },
     {
@@ -14609,6 +14599,16 @@
       "status": "completed",
       "score": 0,
       "episodes_watched": 0,
+      "episodes_total": 12
+    },
+    {
+      "id": 62435,
+      "title": "Sekai Saikyou no Kouei: Meikyuukoku no Shinjin Tansakusha",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1380/157378.jpg?s=0de33d456c567d716f56be530f736d83",
+      "url": "https://myanimelist.net/anime/62435/Sekai_Saikyou_no_Kouei__Meikyuukoku_no_Shinjin_Tansakusha",
+      "status": "completed",
+      "score": 0,
+      "episodes_watched": 12,
       "episodes_total": 12
     },
     {
@@ -15766,6 +15766,26 @@
       "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1811/162268.jpg?s=8084f4d9448b044bbecb7a7be8ba72b2",
       "url": "https://myanimelist.net/anime/62978/Majutsu_wo_Kiwamete_Tabi_ni_Deta_Tensei_Elf_Moteamashita_Jumyou_de_Ikeru_Densetsu_to_Naru",
+      "status": "plan_to_watch",
+      "score": 0,
+      "episodes_watched": 0,
+      "episodes_total": 0
+    },
+    {
+      "id": 60525,
+      "title": "Nozomanu Fushi no Boukensha II",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1424/161688.jpg?s=3cff801a4b38c4983903071d8152c17c",
+      "url": "https://myanimelist.net/anime/60525/Nozomanu_Fushi_no_Boukensha_II",
+      "status": "plan_to_watch",
+      "score": 0,
+      "episodes_watched": 0,
+      "episodes_total": 0
+    },
+    {
+      "id": 59928,
+      "title": "Ookami to Koushinryou: Merchant Meets the Wise Wolf 2nd Season",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1953/161238.jpg?s=5aa691361a0145fcbf4b1d02d719ad8e",
+      "url": "https://myanimelist.net/anime/59928/Ookami_to_Koushinryou__Merchant_Meets_the_Wise_Wolf_2nd_Season",
       "status": "plan_to_watch",
       "score": 0,
       "episodes_watched": 0,
