@@ -1,5 +1,5 @@
 {
-  "updated_at": 1798510183,
+  "updated_at": 1798540020,
   "entries": [
     {
       "id": 63537,
@@ -9492,13 +9492,13 @@
       "episodes_total": 24
     },
     {
-      "id": 25777,
-      "title": "Shingeki no Kyojin Season 2",
-      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/4/84177.jpg?s=734c3745263da83f97200b61cd9c173f",
-      "url": "https://myanimelist.net/anime/25777/Shingeki_no_Kyojin_Season_2",
+      "id": 35760,
+      "title": "Shingeki no Kyojin Season 3",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1173/92110.jpg?s=1e6986dedb9d081635004598bf879a5f",
+      "url": "https://myanimelist.net/anime/35760/Shingeki_no_Kyojin_Season_3",
       "status": "watching",
       "score": 0,
-      "episodes_watched": 0,
+      "episodes_watched": 2,
       "episodes_total": 12
     },
     {
@@ -14678,8 +14678,28 @@
       "url": "https://myanimelist.net/anime/16498/Shingeki_no_Kyojin",
       "status": "completed",
       "score": 0,
-      "episodes_watched": 0,
+      "episodes_watched": 25,
       "episodes_total": 25
+    },
+    {
+      "id": 18397,
+      "title": "Shingeki no Kyojin OVA",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/9/59221.jpg?s=a8c29b9e58809560cb75c24f3f299523",
+      "url": "https://myanimelist.net/anime/18397/Shingeki_no_Kyojin_OVA",
+      "status": "completed",
+      "score": 0,
+      "episodes_watched": 3,
+      "episodes_total": 3
+    },
+    {
+      "id": 25777,
+      "title": "Shingeki no Kyojin Season 2",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/4/84177.jpg?s=734c3745263da83f97200b61cd9c173f",
+      "url": "https://myanimelist.net/anime/25777/Shingeki_no_Kyojin_Season_2",
+      "status": "completed",
+      "score": 0,
+      "episodes_watched": 12,
+      "episodes_total": 12
     },
     {
       "id": 63292,
