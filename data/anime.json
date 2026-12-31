@@ -1,5 +1,5 @@
 {
-  "updated_at": 1798711931,
+  "updated_at": 1798741449,
   "entries": [
     {
       "id": 63537,
@@ -2068,7 +2068,7 @@
       "url": "https://myanimelist.net/anime/63045/Demons_Crest",
       "status": "watching",
       "score": 0,
-      "episodes_watched": 6,
+      "episodes_watched": 9,
       "episodes_total": 0
     },
     {
@@ -9084,7 +9084,7 @@
     {
       "id": 61578,
       "title": "Seitokai ni mo Ana wa Aru!",
-      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1877/160134.jpg?s=bc3296adf5c2bab2afc61ac5c88628ed",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1810/159933.jpg?s=ab9f02a76ad487ab7449a0d31aca9273",
       "url": "https://myanimelist.net/anime/61578/Seitokai_ni_mo_Ana_wa_Aru",
       "status": "watching",
       "score": 0,
@@ -9992,6 +9992,16 @@
       "episodes_total": 24
     },
     {
+      "id": 64467,
+      "title": "Sudachi no Maoujou",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1613/162436.jpg?s=cbe5d2c42de23e8319161d4759e00215",
+      "url": "https://myanimelist.net/anime/64467/Sudachi_no_Maoujou",
+      "status": "watching",
+      "score": 0,
+      "episodes_watched": 1,
+      "episodes_total": 0
+    },
+    {
       "id": 49980,
       "title": "Sugar Apple Fairy Tale",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1897/131300.jpg?s=29649fcfb0748ad1f4fa52c9b0dd3790",
@@ -10449,16 +10459,6 @@
       "status": "watching",
       "score": 0,
       "episodes_watched": 1,
-      "episodes_total": 12
-    },
-    {
-      "id": 63712,
-      "title": "Tensei Goblin dakedo Shitsumon Aru?",
-      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1760/159941.jpg?s=340f0b35ab1db718852411a221953142",
-      "url": "https://myanimelist.net/anime/63712/Tensei_Goblin_dakedo_Shitsumon_Aru",
-      "status": "watching",
-      "score": 0,
-      "episodes_watched": 7,
       "episodes_total": 12
     },
     {
@@ -15049,6 +15049,16 @@
       "status": "completed",
       "score": 0,
       "episodes_watched": 0,
+      "episodes_total": 12
+    },
+    {
+      "id": 63712,
+      "title": "Tensei Goblin dakedo Shitsumon Aru?",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1760/159941.jpg?s=340f0b35ab1db718852411a221953142",
+      "url": "https://myanimelist.net/anime/63712/Tensei_Goblin_dakedo_Shitsumon_Aru",
+      "status": "completed",
+      "score": 0,
+      "episodes_watched": 12,
       "episodes_total": 12
     },
     {
