@@ -1,5 +1,5 @@
 {
-  "updated_at": 1798682983,
+  "updated_at": 1798711931,
   "entries": [
     {
       "id": 63537,
@@ -1950,16 +1950,6 @@
       "score": 0,
       "episodes_watched": 0,
       "episodes_total": 25
-    },
-    {
-      "id": 63509,
-      "title": "Dark Summoner to Dekiteiru",
-      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1357/159860.jpg?s=6313758192d314bb476da4c9bf04dbe7",
-      "url": "https://myanimelist.net/anime/63509/Dark_Summoner_to_Dekiteiru",
-      "status": "watching",
-      "score": 0,
-      "episodes_watched": 5,
-      "episodes_total": 12
     },
     {
       "id": 2025,
@@ -4472,6 +4462,16 @@
       "episodes_total": 1
     },
     {
+      "id": 56906,
+      "title": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta (TV Special)",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1150/155201.jpg?s=ae8adaec2481cfbba540a645f3a4ff0c",
+      "url": "https://myanimelist.net/anime/56906/Isekai_de_Cheat_Skill_wo_Te_ni_Shita_Ore_wa_Genjitsu_Sekai_wo_mo_Musou_Suru__Level_Up_wa_Jinsei_wo_Kaeta_TV_Special",
+      "status": "watching",
+      "score": 0,
+      "episodes_watched": 0,
+      "episodes_total": 1
+    },
+    {
       "id": 52359,
       "title": "Isekai de Mofumofu Nadenade suru Tame ni Ganbattemasu.",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1925/139564.jpg?s=98216b8fdc58ef687c22eae41497a72f",
@@ -6670,6 +6670,16 @@
       "score": 0,
       "episodes_watched": 0,
       "episodes_total": 24
+    },
+    {
+      "id": 62978,
+      "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1811/162268.jpg?s=8084f4d9448b044bbecb7a7be8ba72b2",
+      "url": "https://myanimelist.net/anime/62978/Majutsu_wo_Kiwamete_Tabi_ni_Deta_Tensei_Elf_Moteamashita_Jumyou_de_Ikeru_Densetsu_to_Naru",
+      "status": "watching",
+      "score": 0,
+      "episodes_watched": 1,
+      "episodes_total": 0
     },
     {
       "id": 1017,
@@ -10448,7 +10458,7 @@
       "url": "https://myanimelist.net/anime/63712/Tensei_Goblin_dakedo_Shitsumon_Aru",
       "status": "watching",
       "score": 0,
-      "episodes_watched": 5,
+      "episodes_watched": 7,
       "episodes_total": 12
     },
     {
@@ -12502,6 +12512,16 @@
       "episodes_total": 13
     },
     {
+      "id": 63509,
+      "title": "Dark Summoner to Dekiteiru",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1357/159860.jpg?s=6313758192d314bb476da4c9bf04dbe7",
+      "url": "https://myanimelist.net/anime/63509/Dark_Summoner_to_Dekiteiru",
+      "status": "completed",
+      "score": 0,
+      "episodes_watched": 12,
+      "episodes_total": 12
+    },
+    {
       "id": 61196,
       "title": "Dead Account",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1622/154192.jpg?s=897e5a5de3dd4659de625d2331e86cd3",
@@ -13008,7 +13028,7 @@
       "url": "https://myanimelist.net/anime/52830/Isekai_de_Cheat_Skill_wo_Te_ni_Shita_Ore_wa_Genjitsu_Sekai_wo_mo_Musou_Suru__Level_Up_wa_Jinsei_wo_Kaeta",
       "status": "completed",
       "score": 0,
-      "episodes_watched": 0,
+      "episodes_watched": 13,
       "episodes_total": 13
     },
     {
@@ -14598,7 +14618,7 @@
       "url": "https://myanimelist.net/anime/47790/Sekai_Saikou_no_Ansatsusha_Isekai_Kizoku_ni_Tensei_suru",
       "status": "completed",
       "score": 0,
-      "episodes_watched": 0,
+      "episodes_watched": 12,
       "episodes_total": 12
     },
     {
@@ -15722,6 +15742,16 @@
       "episodes_total": 0
     },
     {
+      "id": 63822,
+      "title": "Isekai de Cheat Skill wo Te ni Shita Ore wa, Genjitsu Sekai wo mo Musou Suru: Level Up wa Jinsei wo Kaeta 2nd Season",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1560/162392.jpg?s=25868bb2899098a11d2bd95bef27e1dd",
+      "url": "https://myanimelist.net/anime/63822/Isekai_de_Cheat_Skill_wo_Te_ni_Shita_Ore_wa_Genjitsu_Sekai_wo_mo_Musou_Suru__Level_Up_wa_Jinsei_wo_Kaeta_2nd_Season",
+      "status": "plan_to_watch",
+      "score": 0,
+      "episodes_watched": 0,
+      "episodes_total": 12
+    },
+    {
       "id": 64058,
       "title": "Kagurabachi",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1860/162195.jpg?s=7a843507de2f0849a702c38f66f5d3a4",
@@ -15782,16 +15812,6 @@
       "episodes_total": 1
     },
     {
-      "id": 62978,
-      "title": "Majutsu wo Kiwamete Tabi ni Deta Tensei Elf, Moteamashita Jumyou de Ikeru Densetsu to Naru",
-      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1811/162268.jpg?s=8084f4d9448b044bbecb7a7be8ba72b2",
-      "url": "https://myanimelist.net/anime/62978/Majutsu_wo_Kiwamete_Tabi_ni_Deta_Tensei_Elf_Moteamashita_Jumyou_de_Ikeru_Densetsu_to_Naru",
-      "status": "plan_to_watch",
-      "score": 0,
-      "episodes_watched": 0,
-      "episodes_total": 0
-    },
-    {
       "id": 60525,
       "title": "Nozomanu Fushi no Boukensha II",
       "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1424/161688.jpg?s=3cff801a4b38c4983903071d8152c17c",
@@ -15820,6 +15840,16 @@
       "score": 0,
       "episodes_watched": 0,
       "episodes_total": 0
+    },
+    {
+      "id": 56732,
+      "title": "Sekai Saikou no Ansatsusha, Isekai Kizoku ni Tensei suru Season 2",
+      "image": "https://cdn.myanimelist.net/r/192x272/images/anime/1901/162064.jpg?s=ff919b42cee8c7feada10770775cf73a",
+      "url": "https://myanimelist.net/anime/56732/Sekai_Saikou_no_Ansatsusha_Isekai_Kizoku_ni_Tensei_suru_Season_2",
+      "status": "plan_to_watch",
+      "score": 0,
+      "episodes_watched": 0,
+      "episodes_total": 12
     },
     {
       "id": 64950,
